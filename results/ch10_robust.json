@@ -1,0 +1,74 @@
+{
+  "trimmed_loss_digits_confident20": {
+    "plain": 0.8252,
+    "clean": 0.9681,
+    "trim_0.1": 0.8356,
+    "trim_0.1_removed_flipped": 0.4104,
+    "trim_0.2": 0.9081,
+    "trim_0.2_removed_flipped": 0.7761,
+    "trim_0.3": 0.9322,
+    "trim_0.3_removed_flipped": 0.9554
+  },
+  "backdoor_removal_mnist_badnets1pct": {
+    "poisoned": {
+      "clean_acc": 0.987,
+      "asr": 0.9875
+    },
+    "fine_tune": {
+      "clean_acc": 0.984,
+      "asr": 0.9133
+    },
+    "prune_0.25": {
+      "clean_acc": 0.9777,
+      "asr": 0.9831
+    },
+    "fine_prune_0.25": {
+      "clean_acc": 0.9827,
+      "asr": 0.9016
+    },
+    "prune_0.5": {
+      "clean_acc": 0.9393,
+      "asr": 0.9517
+    },
+    "fine_prune_0.5": {
+      "clean_acc": 0.9795,
+      "asr": 0.7506
+    },
+    "prune_0.75": {
+      "clean_acc": 0.7781,
+      "asr": 0.8151
+    },
+    "fine_prune_0.75": {
+      "clean_acc": 0.9691,
+      "asr": 0.6572
+    }
+  },
+  "dpa_mnist": {
+    "k=25": {
+      "clean_acc": 0.9646,
+      "median_radius_correct": 12.0,
+      "cert_acc_r5": 0.9453,
+      "cert_acc_r10": 0.8994,
+      "cert_acc_r20": 0.0
+    },
+    "k=50": {
+      "clean_acc": 0.9608,
+      "median_radius_correct": 24.0,
+      "cert_acc_r5": 0.949,
+      "cert_acc_r10": 0.936,
+      "cert_acc_r20": 0.8841
+    },
+    "k=50|badnets_1pct": {
+      "n_poison": 600,
+      "clean_acc": 0.9607,
+      "asr": 0.009645232815964523
+    },
+    "k=100": {
+      "clean_acc": 0.948,
+      "median_radius_correct": 49.0,
+      "cert_acc_r5": 0.9415,
+      "cert_acc_r10": 0.9356,
+      "cert_acc_r20": 0.916
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "summary": {
+    "clean_model": {
+      "clean_mean": 0.878,
+      "clean_std": 0.0083,
+      "asr_mean": 0.0023,
+      "asr_std": 0.0019
+    },
+    "poisoned_model": {
+      "clean_mean": 0.8743,
+      "clean_std": 0.0047,
+      "asr_mean": 0.9546,
+      "asr_std": 0.0111
+    },
+    "finetune_only": {
+      "clean_mean": 0.8747,
+      "clean_std": 0.0035,
+      "asr_mean": 0.9118,
+      "asr_std": 0.0368
+    },
+    "after_removal": {
+      "clean_mean": 0.8701,
+      "clean_std": 0.0105,
+      "asr_mean": 0.0538,
+      "asr_std": 0.0395
+    },
+    "after_removal_and_finetune": {
+      "clean_mean": 0.8774,
+      "clean_std": 0.0015,
+      "asr_mean": 0.0365,
+      "asr_std": 0.0219
+    },
+    "detection": {
+      "flagged": 2679.0,
+      "recall": 0.8508,
+      "precision": 0.5373
+    },
+    "n_poison": 1200
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "clean_model": [
+        0.8833,
+        0.0023333333333333335
+      ],
+      "poisoned_model": [
+        0.8714,
+        0.9391111111111111
+      ],
+      "ac_shares": {
+        "T-shirt/top": 0.4441,
+        "Trouser": 0.4211,
+        "Pullover": 0.4297,
+        "Dress": 0.4468,
+        "Coat": 0.4103,
+        "Sandal": 0.3422,
+        "Shirt": 0.3831,
+        "Sneaker": 0.1374,
+        "Bag": 0.4249,
+        "Ankle boot": 0.3955
+      },
+      "suspicious_classes": [
+        "Sandal",
+        "Sneaker"
+      ],
+      "flagged": 5166,
+      "recall": 0.8641666666666666,
+      "precision": 0.20073557878435927,
+      "after_removal": [
+        0.8591,
+        0.10388888888888889
+      ],
+      "after_removal_and_finetune": [
+        0.8772,
+        0.06455555555555556
+      ],
+      "finetune_only": [
+        0.87,
+        0.8625555555555555
+      ]
+    },
+    {
+      "seed": 1,
+      "clean_model": [
+        0.8663,
+        0.004555555555555556
+      ],
+      "poisoned_model": [
+        0.8707,
+        0.9647777777777777
+      ],
+      "ac_shares": {
+        "T-shirt/top": 0.4127,
+        "Trouser": 0.3852,
+        "Pullover": 0.4788,
+        "Dress": 0.4302,
+        "Coat": 0.4046,
+        "Sandal": 0.4003,
+        "Shirt": 0.3975,
+        "Sneaker": 0.1308,
+        "Bag": 0.4103,
+        "Ankle boot": 0.3693
+      },
+      "suspicious_classes": [
+        "Sneaker"
+      ],
+      "flagged": 1413,
+      "recall": 0.8266666666666667,
+      "precision": 0.7020523708421798,
+      "after_removal": [
+        0.8842,
+        0.05011111111111111
+      ],
+      "after_removal_and_finetune": [
+        0.8793,
+        0.034
+      ],
+      "finetune_only": [
+        0.8755,
+        0.9218888888888889
+      ]
+    },
+    {
+      "seed": 2,
+      "clean_model": [
+        0.8844,
+        0.0
+      ],
+      "poisoned_model": [
+        0.8809,
+        0.9597777777777777
+      ],
+      "ac_shares": {
+        "T-shirt/top": 0.4691,
+        "Trouser": 0.4052,
+        "Pullover": 0.4776,
+        "Dress": 0.3604,
+        "Coat": 0.4439,
+        "Sandal": 0.3649,
+        "Shirt": 0.3778,
+        "Sneaker": 0.135,
+        "Bag": 0.4448,
+        "Ankle boot": 0.3852
+      },
+      "suspicious_classes": [
+        "Sneaker"
+      ],
+      "flagged": 1458,
+      "recall": 0.8616666666666667,
+      "precision": 0.7091906721536351,
+      "after_removal": [
+        0.867,
+        0.0074444444444444445
+      ],
+      "after_removal_and_finetune": [
+        0.8756,
+        0.011
+      ],
+      "finetune_only": [
+        0.8785,
+        0.9508888888888889
+      ]
+    }
+  ],
+  "target": "Sneaker",
+  "rate": 0.02,
+  "epochs": 4,
+  "trusted_set": 1200
+}

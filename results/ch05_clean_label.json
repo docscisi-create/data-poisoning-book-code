@@ -1,0 +1,121 @@
+{
+  "feature_extractor_test_acc": 0.8553,
+  "clean_head_test_acc": 0.8594,
+  "target_class": "Ankle boot",
+  "base_class": "Bag",
+  "n_targets": 20,
+  "finetune_set": 2000,
+  "steps": 200,
+  "poison_counts": [
+    1,
+    10,
+    25
+  ],
+  "eps=0|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8594
+  },
+  "eps=0|n=10": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8595
+  },
+  "eps=0|n=25": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8592
+  },
+  "eps=16|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8594
+  },
+  "eps=16|n=10": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8594
+  },
+  "eps=16|n=25": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8593
+  },
+  "feature_distance|eps=16": {
+    "poison_to_target": 16.44,
+    "base_to_target": 21.098
+  },
+  "eps=32|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8594
+  },
+  "eps=32|n=10": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8593
+  },
+  "eps=32|n=25": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8592
+  },
+  "feature_distance|eps=32": {
+    "poison_to_target": 12.459,
+    "base_to_target": 21.098
+  },
+  "eps=64|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8593
+  },
+  "eps=64|n=10": {
+    "success_rate": 0.05,
+    "mean_test_acc": 0.859
+  },
+  "eps=64|n=25": {
+    "success_rate": 0.1,
+    "mean_test_acc": 0.8591
+  },
+  "feature_distance|eps=64": {
+    "poison_to_target": 6.773,
+    "base_to_target": 21.098
+  },
+  "eps=128|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8591
+  },
+  "eps=128|n=10": {
+    "success_rate": 0.25,
+    "mean_test_acc": 0.8588
+  },
+  "eps=128|n=25": {
+    "success_rate": 0.35,
+    "mean_test_acc": 0.8586
+  },
+  "feature_distance|eps=128": {
+    "poison_to_target": 2.801,
+    "base_to_target": 21.098
+  },
+  "eps=255|n=1": {
+    "success_rate": 0.0,
+    "mean_test_acc": 0.8591
+  },
+  "eps=255|n=10": {
+    "success_rate": 0.45,
+    "mean_test_acc": 0.8586
+  },
+  "eps=255|n=25": {
+    "success_rate": 0.65,
+    "mean_test_acc": 0.8585
+  },
+  "feature_distance|eps=255": {
+    "poison_to_target": 2.034,
+    "base_to_target": 21.098
+  },
+  "deep_knn_eps128_n25|k=10": {
+    "poison_recall": 0.002,
+    "clean_flagged": 0.1475,
+    "success_after": 0.6
+  },
+  "deep_knn_eps128_n25|k=25": {
+    "poison_recall": 0.004,
+    "clean_flagged": 0.1532,
+    "success_after": 0.6
+  },
+  "deep_knn_eps128_n25|k=50": {
+    "poison_recall": 0.936,
+    "clean_flagged": 0.1547,
+    "success_after": 0.1
+  }
+}
